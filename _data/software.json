@@ -38,6 +38,10 @@
     "0.342": {
       "date": "2026-11-29",
       "summary": "Adds a saved rank-focus slider and support for verified all-rank recommendation updates."
+    },
+    "0.343": {
+      "date": "2026-12-05",
+      "summary": "Adds support for verified lane matchup updates learned from current games."
     }
   }
 }
