@@ -42,6 +42,10 @@
     "0.343": {
       "date": "2026-12-05",
       "summary": "Adds support for verified lane matchup updates learned from current games."
+    },
+    "0.344": {
+      "date": "2026-12-05",
+      "summary": "Shows the active patch and last update date on the dashboard. Removes the Full context button."
     }
   }
 }
