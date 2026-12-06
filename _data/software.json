@@ -46,6 +46,10 @@
     "0.344": {
       "date": "2026-12-05",
       "summary": "Shows the active patch and last update date on the dashboard. Removes the Full context button."
+    },
+    "0.500": {
+      "date": "2026-12-06",
+      "summary": "Choose your rank from a dropdown or fine-tune an editable mix. This milestone brings together all-rank learning, draft-aware recommendations, learned lane matchups and automatic statistical updates."
     }
   }
 }
