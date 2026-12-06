@@ -50,6 +50,10 @@
     "0.500": {
       "date": "2026-12-06",
       "summary": "Choose your rank from a dropdown or fine-tune an editable mix. This milestone brings together all-rank learning, draft-aware recommendations, learned lane matchups and automatic statistical updates."
+    },
+    "0.501": {
+      "date": "2026-12-06",
+      "summary": "Improved hero recognition on Windows HDR displays. Confirmed picks stay visible through brief brightness changes, position percentages survive draft refreshes, and the compact overlay starts hidden and can sit on a second monitor. The statistical model is unchanged."
     }
   }
 }
