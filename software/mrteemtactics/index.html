@@ -7,8 +7,8 @@ section: software
 {% assign tactics = site.data.software.apps | where: 'id', 'mrteemtactics' | first %}
 {% assign release = site.data[tactics.release] %}
 {% assign notes = site.data.software.tactics_notes[release.version] %}
-{% capture release_url %}https://github.com/ReallyMadCow/teepeople-site/releases/tag/mrteemtactics-{{ release.version }}{% endcapture %}
-{% capture installer_url %}https://github.com/ReallyMadCow/teepeople-site/releases/download/mrteemtactics-{{ release.version }}/MrTeemTactics-{{ release.version }}-win64.msi{% endcapture %}
+{% capture release_url %}https://github.com/TeePeople/teepeople-site/releases/tag/mrteemtactics-{{ release.version }}{% endcapture %}
+{% capture installer_url %}https://github.com/TeePeople/teepeople-site/releases/download/mrteemtactics-{{ release.version }}/MrTeemTactics-{{ release.version }}-win64.msi{% endcapture %}
 <section class="wrap signal-banner app-banner">
   <a class="crumb" href="{{ '/software/' | relative_url }}">Software catalogue</a>
   <p class="status">{{ tactics.status | capitalize | escape }} · {{ tactics.platforms | join: ', ' | escape }}</p>

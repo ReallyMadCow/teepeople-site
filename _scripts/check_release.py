@@ -105,9 +105,12 @@ def validate_windows_release(root, apps):
     version = record["version"]
     require(re.fullmatch(r"(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)", version),
             "MrTeemTactics version must match the release tag format, such as 0.334.")
-    installer = ("https://github.com/ReallyMadCow/teepeople-site/releases/download/"
+    installer = ("https://github.com/TeePeople/teepeople-site/releases/download/"
                  f"mrteemtactics-{version}/MrTeemTactics-{version}-win64.msi")
-    require(payload.get("url") == installer, "MrTeemTactics installer URL differs from the application feed.")
+    # Existing signed manifests must remain byte-identical across the owner rename.
+    previous_owner = installer.replace("/TeePeople/teepeople-site/", "/ReallyMadCow/teepeople-site/", 1)
+    require(payload.get("repository_id") == 1180487765 and payload.get("url") in (installer, previous_owner),
+            "MrTeemTactics installer URL or repository differs from the application feed.")
     return record, installer
 
 
