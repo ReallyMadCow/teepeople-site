@@ -54,6 +54,10 @@
     "0.501": {
       "date": "2026-12-06",
       "summary": "Improved hero recognition on Windows HDR displays. Confirmed picks stay visible through brief brightness changes, position percentages survive draft refreshes, and the compact overlay starts hidden and can sit on a second monitor. The statistical model is unchanged."
+    },
+    "0.502": {
+      "date": "2026-12-07",
+      "summary": "Keeps Windows and statistical updates working through the TeePeople GitHub rename. No recommendation model changes."
     }
   }
 }
